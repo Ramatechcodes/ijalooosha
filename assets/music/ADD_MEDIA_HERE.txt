@@ -1,0 +1,1 @@
+Copy a licensed/original MP3 into this folder. Set MUSIC_FILE at the top of ../script.js.

@@ -1,0 +1,1 @@
+Copy your MP4 video clips into this folder. Then list each relative path in VIDEO_SLIDES at the top of ../script.js.
