@@ -3,11 +3,11 @@
   "name": "ijalooosha",
   "main": "worker.js",
   "compatibility_date": "2026-12-25",
- "assets": {
+"assets": {
   "directory": ".",
   "binding": "ASSETS",
   "html_handling": "none",
-  "run_worker_first": ["/api/*", "/admin"]
+  "run_worker_first": ["/", "/api/*", "/admin", "/admin.html"]
 },
   "d1_databases": [
     {

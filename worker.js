@@ -38,7 +38,11 @@ function device(ua="") {
 export default {
  async fetch(req,env) {
   const u=new URL(req.url), p=u.pathname;
-  if(p==="/admin") return Response.redirect(new URL("/admin.html",u),302);
+  // Serve homepage and admin HTML directly.
+if(p==="/" || p==="/admin" || p==="/admin.html") {
+  const assetPath = p==="/" ? "/index.html" : "/admin.html";
+  return env.ASSETS.fetch(new Request(new URL(assetPath,u),req));
+}
 
   if(p==="/api/visit" && req.method==="POST") {
    try {
