@@ -1,61 +1,58 @@
 # RAMATECHCODE — Abiodun Ijalo Oosha Birthday Tribute
 
-## IMPORTANT: where to add pictures, videos and music
+A cinematic birthday tribute website celebrating Abiodun Ijalo Oosha.
 
-Open `script.js`. At the VERY TOP are three editable lists:
+## Project structure
 
-1. `PHOTO_SLIDES` — add each photo filename here.
-2. `VIDEO_SLIDES` — add each video filename here.
-3. `MUSIC_FILE` — set the MP3 filename here.
+- `index.html` — Website structure
+- `style.css` — Website styling
+- `script.js` — Website interactions and media configuration
+- `assets/` — Images, photos, videos and music
 
-### Photo setup
-Copy photos into `assets/photos/`. Example:
-- `assets/photos/photo1.jpg`
-- `assets/photos/photo2.jpg`
+## Add pictures
 
-Then in `script.js`:
-```js
-const PHOTO_SLIDES = [
-  { src: "assets/boss.webp", caption: "THE CELEBRANT" },
-  { src: "assets/photos/photo1.jpg", caption: "ON SET" },
-  { src: "assets/photos/photo2.jpg", caption: "RED CARPET" }
-];
+Place additional pictures inside `assets/photos/`.
+
+Example:
+
+```text
+assets/photos/photo1.jpg
+assets/photos/photo2.jpg
 ```
-The filename and extension must match exactly. `Photo1.JPG` and `photo1.jpg` are different on many web hosts.
 
-### Video setup
-Copy videos into `assets/videos/`. MP4 (H.264 video + AAC audio) is recommended.
-```js
-const VIDEO_SLIDES = [
-  { src: "assets/videos/scene1.mp4", title: "MOVIE SCENE" },
-  { src: "assets/videos/bts.mp4", title: "BEHIND THE SCENES" }
-];
+Update `PHOTO_SLIDES` in `script.js` to use the correct filenames.
+
+## Add videos
+
+Place MP4 videos inside `assets/videos/`.
+
+Example:
+
+```text
+assets/videos/movie1.mp4
+assets/videos/movie2.mp4
 ```
-Avoid huge files; compress clips before publishing. Test each clip locally.
 
-### Music setup
-Copy an MP3 you own or have permission to use into `assets/music/`, then:
-```js
-const MUSIC_FILE = "assets/music/birthday-instrumental.mp3";
-```
-A visitor must tap SOUND ON because browsers block autoplay with sound.
+Update `VIDEO_SLIDES` in `script.js`.
 
-## Do not use Windows copy paths
-Wrong: `C:\Users\YourName\Pictures\photo1.jpg`
-Correct: `assets/photos/photo1.jpg`
+## Add music
 
-## Run on Windows
-1. Extract the ZIP.
-2. Open the project folder in VS Code.
-3. Right-click `index.html` and choose Open with Live Server (install the Live Server extension if needed), or open `index.html` in a browser.
-4. Keep all folders together.
+Place permitted MP3 files inside `assets/music/`.
+
+Update `MUSIC_FILE` in `script.js`.
+
+Visitors may need to tap the sound button because browsers restrict autoplay with sound.
+
+## Run locally
+
+Open `index.html` in your browser or use VS Code with Live Server.
 
 ## Publish
-Upload the entire project folder to Netlify or connect its GitHub repository. Do not upload only `index.html`; include `style.css`, `script.js` and the complete `assets` folder.
 
-## Notes
-- The guestbook stores messages only in the current visitor's browser. A public shared guestbook needs a database.
-- The countdown is inactive until `BIRTHDAY_DATE` is filled with a real YYYY-MM-DD date.
-- The timeline is generic and should be updated only with verified career facts.
-- Confirm permission before publishing private photos, film clips, interviews or copyrighted music.
-"# ijalooosha" 
+Upload or deploy the complete project, including the entire `assets` folder.
+
+Make sure filenames and extensions match exactly.
+
+## Credits and permissions
+
+Confirm permission before publishing private photographs, film clips, interviews or copyrighted music.
